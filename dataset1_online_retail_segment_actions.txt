@@ -1,0 +1,4 @@
+Champions: VIP rewards, referrals, premium support
+Loyal: Upsell, cross-sell, loyalty points
+At Risk: Win-back offers, reminders
+Lost: Re-acquisition campaigns, surveys
